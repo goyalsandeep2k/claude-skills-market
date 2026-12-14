@@ -279,6 +279,26 @@
       "featured": true,
       "new": true,
       "createdAt": "2026-05-29"
+    },
+    {
+      "id": "arr-funnel-planner",
+      "name": "ARR Funnel Planner",
+      "fullName": "ARR Funnel Planner — Back-Solve MQLs & Forecast Monthly",
+      "emoji": "📈",
+      "color": "#0ea5e9",
+      "author": "goyalsandeep2k",
+      "authorName": "Sandeep Goyal",
+      "description": "Interviews you on ARR goal, deal size, and target MQL-to-opportunity and conversion rates, back-solves the MQLs, pipeline, and monthly plan you need, then each month scores leading vs lagging indicators and forecasts where ARR will land.",
+      "tags": ["ARR", "MQL", "Funnel", "GTM", "Forecasting", "Demand Gen"],
+      "category": "planning",
+      "installCommand": "plan my ARR funnel",
+      "rawUrl": "https://raw.githubusercontent.com/goyalsandeep2k/claude-skills/main/skills/arr-funnel-planner/SKILL.md",
+      "repoUrl": "https://github.com/goyalsandeep2k/claude-skills/tree/main/skills/arr-funnel-planner",
+      "downloads": 0,
+      "stars": 0,
+      "featured": false,
+      "new": true,
+      "createdAt": "2026-12-13"
     }
   ],
   "categories": [
@@ -291,7 +311,7 @@
     {"id": "job-search", "label": "💼 Job Search"}
   ],
   "stats": {
-    "totalSkills": 15,
+    "totalSkills": 16,
     "totalDownloads": 620,
     "totalContributors": 1,
     "totalStars": 202
